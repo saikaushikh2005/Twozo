@@ -1,0 +1,71 @@
+body{
+    background-image: url(vkbackground.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.formData{
+    background-color: aliceblue;
+    border-radius: 10px;
+    width: 24%;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.entire{
+    display: flex;
+    justify-content: space-between;
+}
+
+input{
+    border: 2px solid black;
+    margin-left: 10px;
+}
+
+button{
+    border: 0px;
+    background-color: lightblue;
+    border-radius: 10px;
+    margin: 8px;
+    padding: 5px;
+    width: 70px;
+}
+
+form{
+    align-items: center;
+    background-size: cover;
+}
+
+h1{
+    text-align: center;
+}
+
+.Output{
+    background-color: aliceblue;
+    border-radius: 10px;
+    margin-top: 20px;
+    width: 100%;
+    height: 400px;
+    align-items: center;
+
+}
+
+.error{
+    color: red;
+}
+
+.content{
+    background-color: beige;
+    width: 20%;
+    height: 300px;
+    justify-content: space-evenly;
+    padding: 5px;
+}
+
+.containers{
+    display: flex;
+    justify-content: space-evenly;
+
+}
+

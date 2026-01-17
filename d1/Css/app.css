@@ -1,0 +1,48 @@
+#Nova{
+    padding: 20px;
+    margin-left: 100px; 
+    margin-top: 20px; 
+}
+
+.left{
+    background-color: #1b2f45;
+    color: white;
+    width: 100%;
+    height: 1000px;
+    
+}
+
+#button1{
+    background-color: lightskyblue;
+    width: 150px;
+    height: 50px;
+    color: white;
+    border-radius: 30px;
+    font-size: medium;
+}
+
+li{
+    
+    display:inline;
+   
+    color:black;
+}
+body{
+    background-image: url("image.png");
+    color:white;
+    padding:20px;
+    height:548px;
+    display:flex;
+    flex-wrap: wrap;
+
+}
+.container{
+    position: relative;
+    text-align: center;
+    color: white;
+}
+.top{
+    position: absolute;
+    top:8px;
+    left:16px;
+}

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Cricketers page</title>
+        <link rel="stylesheet" href="CSS/main.css">
+        <meta charset="utf-8" />
+    </head>
+    <body>
+        <div class="entire">
+            <div class="formData">
+                <form>
+                    <h1>Fill Player's Info</h1>
+                    <label>Name</label>
+                    <input type="text" name="name" placeholder="Enter Player name" class="NameField">
+                    <p id="emptyName" class="error"></p>
+                    <label>Age</label>
+                    <input type="number" name="age" placeholder="Enter Player age" class="AgeField" max="80" min="5">
+                    <p id="invalidAge" class="error"></p>
+                    <label>Country</label>
+                    <input type="text" name="country" placeholder="Enter Player country" class="CountryField">
+                    <p id="emptyCountry" class="error"></p>
+                    <label>Ranking</label>
+                    <input type="number" name="ranking" placeholder="Enter Player ranking" class="RankingField" min="1" max="200">
+                    <p id="invalidRanking" class="error"></p>
+                    <button type="button" onclick="handleSubmit();">Submit</button>
+                    <button type="reset">Reset</button>
+                </form>
+            </div>
+        </div>
+        <div class="Output">
+            <h1>Player's Info</h1>
+            <div class="containers">
+                <div class="content">
+                    <button onclick="handleEdit();">Edit</button>
+                    <button onclick="handleSave();">Save</button>
+                    <button onclick="handleDelete();">Delete</button>
+                    <button onclick="handleRestore();">Restore</button>
+
+                    <p class="PlayerName"></p>
+                    <p class="emptyNameOutput"></p>
+                    <p class="PlayerAge"></p>
+                    <p class="invalidAgeOutput"></p>
+                    <p class="PlayerCountry"></p>
+                    <p class="emptyCountryOutput"></p>
+                    <p class="PlayerRanking"></p>
+                    <p class="invalidRankingOutput"></p>
+                </div>
+                <div class="content">
+                    <button onclick="handleEdit();">Edit</button>
+                    <button onclick="handleSave();">Save</button>
+                    <button onclick="handleDelete();">Delete</button>
+                    <button onclick="handleRestore();">Restore</button>
+                </div>
+                <div class="content">
+                    <button onclick="handleEdit();">Edit</button>
+                    <button onclick="handleSave();">Save</button>
+                    <button onclick="handleDelete();">Delete</button>
+                    <button onclick="handleRestore();">Restore</button>
+                </div>
+                <div class="content">
+                    <button onclick="handleEdit();">Edit</button>
+                    <button onclick="handleSave();">Save</button>
+                    <button onclick="handleDelete();">Delete</button>
+                    <button onclick="handleRestore();">Restore</button>
+                </div>
+            </div>
+        </div>
+        <script src="script.js"></script>
+    </body>
+</html>

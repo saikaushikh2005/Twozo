@@ -1,0 +1,40 @@
+body{
+    background-color: aqua;
+    justify-content: space-evenly;
+    display: flex;
+    padding: 20px;
+}
+form{
+    background-color: white;
+    width: 400px;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+label{
+    display: block;
+}
+
+button{
+    margin-top: 15px;
+    border-radius: 15px;
+    height: 40px;
+    width: 80px;
+    background-color: aqua;
+    color: black;
+    border: 0px;
+}
+
+#output{
+    background-color: white;
+    width: 350px;
+    height: 155px;
+    transform: scaleY(10px);
+    margin-top: 100px;
+    border-radius: 10px;
+    padding: 10px;
+}
+
+.error{
+    color: red;
+}

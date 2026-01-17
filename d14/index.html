@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8" />
+        <title>Cricketers Info</title>
+        <link rel="stylesheet" href="CSS/main.css">
+    </head>
+    <body>
+        <div class="inputDivision">
+            <label>Name</label>
+            <input type="text" name="name" placeholder="Enter Player name" class="NameField">
+            <p id="emptyName" class="error"></p>
+            <label>Age</label>
+            <input type="number" name="age" placeholder="Enter Player age" class="AgeField" max="80" min="5">
+            <p id="invalidAge" class="error"></p>
+            <label>Country</label>
+            <input type="text" name="country" placeholder="Enter Player country" class="CountryField">
+            <p id="emptyCountry" class="error"></p>
+            <label>Ranking</label>
+            <input type="number" name="ranking" placeholder="Enter Player ranking" class="RankingField" min="1" max="200">
+            <p id="invalidRanking" class="error"></p>
+            <div class="buttons">
+                <button type="button" onclick="handleSubmit();">Submit</button>
+                <button type="reset">Reset</button>
+            </div>
+            
+        </form>
+        </div>
+        <div class="output">
+            <div class="containers">
+                <div class="content">
+                    <button onclick="handleEdit()">Edit</button>
+                    <button onclick="handleSave()">Save</button>
+                    <button onclick="handleDelete()">Delete</button>
+
+                    <p id="outputPlayer1"></p>
+
+                    <button onclick="handleEdit()">Edit</button>
+                    <button onclick="handleSave()">Save</button>
+                    <button onclick="handleDelete()">Delete</button>
+                    <p id="outputPlayer2"></p>
+
+
+                </div>
+                <div class="content">
+                    <button onclick="handleEdit()">Edit</button>
+                    <button onclick="handleSave()">Save</button>
+                    <button onclick="handleDelete()">Delete</button>
+
+                    <p id="outputPlayer3"></p>
+
+                    <button onclick="handleEdit()">Edit</button>
+                    <button onclick="handleSave()">Save</button>
+                    <button onclick="handleDelete()">Delete</button>
+                    <p id="outputPlayer4"></p>
+                </div>
+                <div class="content">
+                    <button onclick="handleEdit()">Edit</button>
+                    <button onclick="handleSave()">Save</button>
+                    <button onclick="handleDelete()">Delete</button>
+
+                    <p id="outputPlayer5"></p>
+
+                    <button onclick="handleEdit()">Edit</button>
+                    <button onclick="handleSave()">Save</button>
+                    <button onclick="handleDelete()">Delete</button>
+                    <p id="outputPlayer6"></p>
+                </div>
+                <div class="content">
+                    <button onclick="handleEdit()">Edit</button>
+                    <button onclick="handleSave()">Save</button>
+                    <button onclick="handleDelete()">Delete</button>
+
+                    <p id="outputPlayer7"></p>
+
+                    <button onclick="handleEdit()">Edit</button>
+                    <button onclick="handleSave()">Save</button>
+                    <button onclick="handleDelete()">Delete</button>
+                    <p id="outputPlayer8"></p>
+                </div>
+            </div>
+        </div>
+        <div>
+            <h1>Players Info</h1>
+            <div class="database">
+                
+            </div>
+        </div>
+        <script src="index.js"></script>
+    </body>
+</html>

@@ -1,0 +1,49 @@
+body{
+    display: grid;
+    background-image: url("image.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    color:white;
+    padding:20px;
+    height:548px;
+    display:grid;
+    flex-wrap: wrap;
+}
+#Nova{
+    padding: 20px;
+    margin-left: 100px; 
+    margin-top: 20px; 
+}
+
+.left{
+    background-color: #1b2f45;
+    height: 100%;
+    width: 50%;
+    position: fixed;
+    z-index: 1;
+    top: 0;
+    left: 0;
+    overflow-x: hidden;
+    padding: 20px;
+    
+}
+
+#button1{
+    background-color: lightskyblue;
+    width: 150px;
+    height: 50px;
+    color: white;
+    border-radius: 30px;
+    font-size: medium;
+}
+li{
+    
+    display:inline flex;
+   
+    color:black;
+}
+
+.cont{
+    position: relative;
+}
+

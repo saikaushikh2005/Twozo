@@ -1,0 +1,118 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.nav_panel{
+    display: flex;
+    justify-content:space-between;
+    width: 56%;
+    align-items: center;
+    list-style-type: none;
+    color: dimgrey;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.Get_started_button{
+    background-color:#388da8;
+    width: 100px;
+    height:30px;
+    color: white;
+    border-radius: 30px;
+    font-size: 14px;
+    border: 0px;
+}
+
+.content{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.info{
+    background-color: ghostwhite;
+    color: black;
+    border-radius: 15px;
+    word-spacing: 2px;
+    width: 30%;
+    padding: 15px;
+}
+
+li{
+    display: inline;    
+}
+
+.learn{
+    background-color: #388da8;
+    height: 40px;
+    width: 130px;
+    border-radius: 10px;
+    color: white;
+    font-size: 14px;
+    border: 0px;
+}
+
+.logo{
+   width: 45px;
+   height: 40px;
+   align-items: center;
+}
+
+.company_title{
+    font-weight: 500;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    letter-spacing: 2px;
+    color: dimgrey; 
+}
+
+.dropdown_button{
+    background:none;
+    border:none;
+    color: dimgrey;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 15px;
+}
+
+img{
+    border-radius: 20px;
+    display: flex;
+    width: 590px;
+    height: 450px;
+}
+
+.content_head{
+    color: dimgray; 
+}
+
+.content_text{
+    color: dimgray;
+    justify-content: center;
+    padding: 10px;
+    text-align: justify;
+}
+
+.content_button{ 
+    padding: 10px;
+}
+
+.nav_bar{
+    align-items: center;
+    box-shadow: 0 7px 3px -3px #e3dede;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    height: 90px;
+    justify-content: space-evenly;
+}
+
+.company_details{
+    display: flex;
+    align-items: center;
+}
+
+.work_area::before {
+    content: "";
+    display: flex;
+    height: 80px; 
+}

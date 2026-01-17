@@ -1,0 +1,63 @@
+body{
+    background-image: url(afg.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.inputDivision{
+    background-color: azure;
+    border-radius: 10px;
+    margin: 0 auto;
+    width: 25%;
+    padding: 20px;
+    opacity: 0.7;
+    display: flex;
+    flex-direction: column;
+}
+
+button{
+    border: 0px;
+    background-color: #add8e6;
+    border-radius: 10px;
+    margin: 8px;
+    padding: 5px;
+    width: 70px;
+}
+
+h1{
+    text-align: center;
+}
+
+.output{
+    background-color: #ffffff;
+    border-radius: 10px;
+    margin: auto;
+    margin-top: 20px;
+    width: 90%;
+    padding: 10px;
+    background-image: url("wcimage.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 300px;
+}
+
+.containers{
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.content{
+    background-color: aqua;
+    opacity: 0.7;
+    width: 20%;
+    border-radius: 10px;
+    height: 250px;
+    margin-top: 10px;
+}
+
+button:hover {
+    background-color: #04AA6D;
+    color: white;
+}
+
+

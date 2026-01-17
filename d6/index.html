@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8" />
+        <title>Form validation</title>
+        <link rel="stylesheet" href="CSS/main.css">
+    </head>
+    <body>
+        <div>
+            <h1>Form validation</h1>
+            <form>
+                <label>First Name*:</label>
+                <input type="text" id="firstname">
+                <p id="empty_firstname" class="error"></p>
+                <label>Last Name  :</label>
+                <input type="text" id="lastname">
+                <p></p>
+                <label>Email*:</label>
+                <input type="email" id="email">
+                <p id="empty_email" class="error"></p>
+                <label>Phone*:</label>
+                <input type="tel" id="phone">
+                <p id="empty_phone" class="error"></p>
+                <button type="button" onclick="handle_submit();">Submit</button>
+                <button type="reset">Reset</button>
+            </form>
+        </div>
+        <div id="output">
+            <p id="first_name"></p>
+            <p id="last_name"></p>
+            <p id="email_address"></p>
+            <p id="phone_number"></p>
+        </div>
+        <script src="script.js"></script>
+    </body>
+</html>

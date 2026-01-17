@@ -1,0 +1,23 @@
+#button{
+    background-color: blueviolet;
+    width: 100px;
+    height: 40px;
+    border: 0px;
+    border-radius: 10px;
+}
+
+.page{
+    display: flex;
+    justify-content: space-evenly;
+}
+
+#box{
+    width: 500px;
+    height: 400px;
+    background-color: green;
+    border-radius: 40px;
+}
+
+.button{
+    padding-top: 10px;
+}
